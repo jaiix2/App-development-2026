@@ -1,0 +1,40 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId}/attempts/{roundId} {
+      function isOwner() {
+        return request.auth != null && request.auth.uid == userId;
+      }
+
+      allow read: if isOwner();
+      allow create: if isOwner()
+        && request.resource.data.keys().hasAll([
+          'schemaVersion',
+          'variant',
+          'categoryId',
+          'questionCount',
+          'correctCount',
+          'submittedAt'
+        ])
+        && request.resource.data.keys().hasOnly([
+          'schemaVersion',
+          'variant',
+          'categoryId',
+          'questionCount',
+          'correctCount',
+          'submittedAt'
+        ])
+        && request.resource.data.schemaVersion == 1
+        && request.resource.data.variant == 'B'
+        && request.resource.data.categoryId == 17
+        && request.resource.data.questionCount == 5
+        && request.resource.data.correctCount is int
+        && request.resource.data.correctCount >= 0
+        && request.resource.data.correctCount <= 5
+        && request.resource.data.submittedAt == request.time;
+
+      allow update, delete: if false;
+    }
+  }
+}

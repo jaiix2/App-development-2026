@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "190883517706",
+    "project_id": "science-signal-class-b",
+    "storage_bucket": "science-signal-class-b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:190883517706:android:660655ad38810925e6d6f3",
+        "android_client_info": {
+          "package_name": "com.example.class_b_science_trivia_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUj4WdpbiwwccC0bliBZZ9KdvhkowBv5E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
