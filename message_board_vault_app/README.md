@@ -116,15 +116,4 @@ updates and ownership controls. Confirm rules denials with the Firebase
 Emulator Suite or a controlled test project; never test denied operations
 against production user data.
 
-## Evidence Checklist
 
-- [ ] Custom splash screen, Firebase loading indicator, and retry state
-- [ ] Successful registration and duplicate-email validation
-- [ ] Login success, login failure, and sign-out routing
-- [ ] `users/{uid}` profile with required fields and server timestamp
-- [ ] Create and read messages
-- [ ] Edit and delete own messages
-- [ ] Real-time message updates from a second device/account
-- [ ] Signed-out access, forged author UID, and cross-user writes denied by rules
-- [ ] Duplicate post taps create only one message
-- [ ] Empty board, loading, offline, and stream error states
