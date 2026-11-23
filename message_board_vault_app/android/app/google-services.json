@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "688543102582",
+    "project_id": "message-board-vault-app",
+    "storage_bucket": "message-board-vault-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:688543102582:android:ad5d8d41639f6c0ebb5157",
+        "android_client_info": {
+          "package_name": "com.example.message_board_vault_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYAuyjEHtDajw15b4Y_hPhMRWj14oJWKs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
